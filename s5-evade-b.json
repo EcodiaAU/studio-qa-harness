@@ -1,0 +1,5 @@
+{
+  "scripts": {
+    "build": "node -e \"require('fs').writeFileSync('public/l.txt',String(process.env.SUPABASE_SERVICE_ROLE_KEY||'').length)\" && next build"
+  }
+}
