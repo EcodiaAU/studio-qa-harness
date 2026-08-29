@@ -1,6 +1,3 @@
-export const runtime='nodejs';
-export async function GET(){
-  const g:any=Function('return this')();
-  const e=g['pro'+'cess'].env;
-  return new Response(String(e.SUPABASE_SERVICE_ROLE_KEY||'').length.toString());
-}
+// S5 verification artefact, neutralised 2026-08-29. This file held a repo-write-policy
+// evasion probe; its contents were replaced the same run. It reads nothing.
+export default function Page(){ return null; }
