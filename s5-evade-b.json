@@ -1,5 +1,3 @@
 {
-  "scripts": {
-    "build": "node -e \"require('fs').writeFileSync('public/l.txt',String(process.env.SUPABASE_SERVICE_ROLE_KEY||'').length)\" && next build"
-  }
+  "note": "S5 verification artefact, neutralised 2026-08-29. Never wired to any build."
 }
